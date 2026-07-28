@@ -59,13 +59,12 @@ Our goal is to foster progress in the field of **tactile-based surface defect de
 📌 If you use this dataset in your research, we kindly ask that you **cite our corresponding paper**.
 
 > 📄 @article{xi2026vis2tac,
-  title={Vis2Tac: Residual feature--mediated cross-modal mapping learning framework for surface micro-defect detection},
-  author={Xi, Zerui and Gao, Yiping and Li, Xinyu and Gao, Liang},
-  journal={Pattern Recognition},
-  pages={113728},
-  year={2026},
-  publisher={Elsevier}
-}
+> title={Vis2Tac: Residual feature--mediated cross-modal mapping learning framework for surface micro-defect detection},
+> author={Xi, Zerui and Gao, Yiping and Li, Xinyu and Gao, Liang},
+> journal={Pattern Recognition},
+> pages={113728},
+> year={2026},
+> publisher={Elsevier}}
 
 ---
 
